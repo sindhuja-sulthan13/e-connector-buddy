@@ -1,0 +1,132 @@
+
+* {
+  box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+      background: #0b1020;
+        color: #f5f7ff;
+          font-family: Arial, sans-serif;
+          }
+
+          .app {
+            min-height: 100vh;
+            }
+
+            .header {
+              display: flex;
+                justify-content: space-between;
+                  align-items: center;
+                    padding: 22px 7%;
+                      border-bottom: 1px solid #252d43;
+                      }
+
+                      .logo {
+                        font-size: 19px;
+                          font-weight: bold;
+                            color: #70eaff;
+                            }
+
+                            .status {
+                              color: #b7c4dc;
+                                font-size: 12px;
+                                }
+
+                                main {
+                                  max-width: 1050px;
+                                    margin: auto;
+                                      padding: 35px 22px;
+                                      }
+
+                                      .hero {
+                                        padding: 45px 25px;
+                                          background: linear-gradient(135deg, #18284a, #251a48);
+                                            border: 1px solid #34456b;
+                                              border-radius: 22px;
+                                              }
+
+                                              .eyebrow {
+                                                color: #70eaff;
+                                                  font-size: 11px;
+                                                    letter-spacing: 2px;
+                                                    }
+
+                                                    h1 {
+                                                      font-size: clamp(30px, 6vw, 48px);
+                                                        line-height: 1.2;
+                                                        }
+
+                                                        h1 span {
+                                                          color: #70eaff;
+                                                          }
+
+                                                          .hero p {
+                                                            color: #c1cce0;
+                                                              line-height: 1.7;
+                                                                max-width: 520px;
+                                                                }
+
+                                                                .primary {
+                                                                  background: #69dff2;
+                                                                    color: #07101e;
+                                                                      border: none;
+                                                                        border-radius: 9px;
+                                                                          padding: 14px 22px;
+                                                                            font-weight: bold;
+                                                                              margin-top: 15px;
+                                                                              }
+
+                                                                              h2 {
+                                                                                margin: 35px 0 20px;
+                                                                                }
+
+                                                                                .features {
+                                                                                  display: grid;
+                                                                                    grid-template-columns: repeat(2, 1fr);
+                                                                                      gap: 15px;
+                                                                                      }
+
+                                                                                      .feature {
+                                                                                        background: #151e32;
+                                                                                          border: 1px solid #293650;
+                                                                                            border-radius: 15px;
+                                                                                              padding: 20px;
+                                                                                              }
+
+                                                                                              .symbol {
+                                                                                                font-size: 30px;
+                                                                                                }
+
+                                                                                                .feature h3 {
+                                                                                                  color: #70eaff;
+                                                                                                  }
+
+                                                                                                  .feature p, .bottom p {
+                                                                                                    color: #aebbd1;
+                                                                                                      line-height: 1.6;
+                                                                                                        font-size: 14px;
+                                                                                                        }
+
+                                                                                                        .bottom {
+                                                                                                          margin-top: 30px;
+                                                                                                            padding: 22px;
+                                                                                                              text-align: center;
+                                                                                                                background: #151e32;
+                                                                                                                  border-radius: 15px;
+                                                                                                                  }
+
+                                                                                                                  @media (max-width: 480px) {
+                                                                                                                    .features {
+                                                                                                                        grid-template-columns: 1fr;
+                                                                                                                          }
+
+                                                                                                                            .header {
+                                                                                                                                padding: 18px 14px;
+                                                                                                                                  }
+
+                                                                                                                                    .logo {
+                                                                                                                                        font-size: 16px;
+                                                                                                                                          }
+                                                                                                                                          }
+                                                                                                                                          
